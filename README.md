@@ -273,11 +273,7 @@ flutter build ios --release
 - Offline operation: Full CRUD on complaints
 - Battery: Efficient background sync
 
-## Support
 
-For issues and questions:
-- Email: support@gramsahayak.com
-- GitHub: https://github.com/gramsahayak/app
 
 ## License
 
